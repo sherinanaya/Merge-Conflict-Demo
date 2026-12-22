@@ -1,3 +1,3 @@
 # Merge Conflict Demo
 
-Welcome to our project!
+HELLO EVERYONE !
