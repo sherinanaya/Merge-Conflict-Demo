@@ -1,5 +1,3 @@
 # Merge Conflict Demo
 
-Welcome to Vcomply!
-HELLO EVERYONE !
-Welcome to our Github!
+made change-1 -by sri lakshmi 
