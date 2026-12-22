@@ -1,3 +1,3 @@
 # Merge Conflict Demo
 
-Welcome to our Github!
+made change-1 -by sri lakshmi 
