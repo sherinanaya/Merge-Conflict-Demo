@@ -1,3 +1,3 @@
 # Merge Conflict Demo
 
-HELLO EVERYONE !
+made change-1 -by sri lakshmi 
